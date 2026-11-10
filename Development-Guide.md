@@ -7,7 +7,7 @@
 본 문서는 프로젝트의 브랜치 전략, 커밋 컨벤션, 코드 리뷰 규칙을 다룹니다.
 
 ## 상호 문서 링크
-- [시작 가이드 (Getting Started)](Getting-Started)
+- [시작 가이드 (Getting Started)](https://github.com/qkrdmsrj/eunseo/wiki/Getting%E2%80%90Started)
 - [문제 해결 및 FAQ (Troubleshooting)](Troubleshooting)
 
 ## 브랜치 전략 (GitHub Flow)
