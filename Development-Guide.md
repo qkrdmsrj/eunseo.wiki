@@ -1,7 +1,7 @@
 ### 페이지 2: `Development Guide`
 - **Page Title:** `Development-Guide`
 - **Content:**
-```markdown
+
 # Development Guide
 
 본 문서는 프로젝트의 브랜치 전략, 커밋 컨벤션, 코드 리뷰 규칙을 다룹니다.
