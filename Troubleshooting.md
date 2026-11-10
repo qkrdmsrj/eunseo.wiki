@@ -4,8 +4,8 @@
 
 ## 주요 가이드 문서 (상호 링크)
 
-- [[Getting-Started]]
-- [[Development-Guide]]
+- [Getting-Started](복사한_전체_URL_주소)
+- [Development-Guide](Development-Guide)
 
 ## 자주 묻는 오류 및 해결책
 
