@@ -3,7 +3,7 @@
 프로젝트 실행 및 CI/CD 파이프라인 운용 과정에서 자주 발생하는 에러와 해결 방법입니다.
 
 ## 주요 가이드 문서 (상호 링크)
-- [Getting-Started](Getting-Started)
+- [Getting-Started](Getting%20Started)
 - [Development-Guide](Development%20Guide)
 
 ## 자주 묻는 오류 및 해결책
