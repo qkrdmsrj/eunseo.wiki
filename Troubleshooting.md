@@ -4,7 +4,7 @@
 
 ## 주요 가이드 문서 (상호 링크)
 
-- [Getting-Started](복사한_전체_URL_주소)
+- [Getting-Started](https://github.com/qkrdmsrj/eunseo/wiki/Getting%E2%80%90Started)
 - [Development-Guide](Development-Guide)
 
 ## 자주 묻는 오류 및 해결책
